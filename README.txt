@@ -1,0 +1,7 @@
+We analyse US gun murder data collected by the FBI.
+
+download-data.R - downloads csv file to data directory
+
+wrangle-data.R - creates a derived dataset and saves as R object n rda directory
+
+analysis.R - generates a plot and saved it to the figs directory
